@@ -9,7 +9,7 @@ You can help me to achieve my goals of improving the world through code, help me
 **About me**
 
 - 💼 Tech Lead | Fullstack | Trainer at [Zenika](http://zenika.com/)
-- 📈 Built [Ts.ED](https://tsed.dev) and toolings - **+2K** stars on GitHub
+- 📈 Built [Ts.ED](https://tsed.dev) and toolings - **+3K** stars on GitHub
 - ❤️ I love TypeScript and JavaScript, but I'm not limited on these languages. Learning new languages is always a funny task for me!
 - 💬 Ask me about anything [here](https://github.com/romakita/romakita/issues)
 
